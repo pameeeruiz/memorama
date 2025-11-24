@@ -164,7 +164,7 @@
             // btnRestart
             // 
             this.btnRestart.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnRestart.Location = new System.Drawing.Point(1264, 6);
+            this.btnRestart.Location = new System.Drawing.Point(884, 6);
             this.btnRestart.Name = "btnRestart";
             this.btnRestart.Size = new System.Drawing.Size(90, 28);
             this.btnRestart.TabIndex = 1;
@@ -236,7 +236,7 @@
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 16.66667F));
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 16.66667F));
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 16.66667F));
-            this.tableLayoutPanel1.Size = new System.Drawing.Size(784, 709);
+            this.tableLayoutPanel1.Size = new System.Drawing.Size(784, 621);
             this.tableLayoutPanel1.TabIndex = 2;
             // 
             // pictureBox1
@@ -246,7 +246,7 @@
             this.pictureBox1.Location = new System.Drawing.Point(14, 14);
             this.pictureBox1.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox1.Size = new System.Drawing.Size(115, 88);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox1.TabIndex = 0;
             this.pictureBox1.TabStop = false;
@@ -255,10 +255,10 @@
             // 
             this.pictureBox2.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox2.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox2.Location = new System.Drawing.Point(142, 14);
+            this.pictureBox2.Location = new System.Drawing.Point(141, 14);
             this.pictureBox2.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox2.Size = new System.Drawing.Size(115, 88);
             this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox2.TabIndex = 1;
             this.pictureBox2.TabStop = false;
@@ -267,10 +267,10 @@
             // 
             this.pictureBox3.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox3.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox3.Location = new System.Drawing.Point(270, 14);
+            this.pictureBox3.Location = new System.Drawing.Point(268, 14);
             this.pictureBox3.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox3.Name = "pictureBox3";
-            this.pictureBox3.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox3.Size = new System.Drawing.Size(115, 88);
             this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox3.TabIndex = 2;
             this.pictureBox3.TabStop = false;
@@ -279,10 +279,10 @@
             // 
             this.pictureBox4.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox4.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox4.Location = new System.Drawing.Point(398, 14);
+            this.pictureBox4.Location = new System.Drawing.Point(395, 14);
             this.pictureBox4.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox4.Name = "pictureBox4";
-            this.pictureBox4.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox4.Size = new System.Drawing.Size(115, 88);
             this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox4.TabIndex = 3;
             this.pictureBox4.TabStop = false;
@@ -291,10 +291,10 @@
             // 
             this.pictureBox5.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox5.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox5.Location = new System.Drawing.Point(526, 14);
+            this.pictureBox5.Location = new System.Drawing.Point(522, 14);
             this.pictureBox5.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox5.Name = "pictureBox5";
-            this.pictureBox5.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox5.Size = new System.Drawing.Size(115, 88);
             this.pictureBox5.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox5.TabIndex = 4;
             this.pictureBox5.TabStop = false;
@@ -303,10 +303,10 @@
             // 
             this.pictureBox6.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox6.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox6.Location = new System.Drawing.Point(654, 14);
+            this.pictureBox6.Location = new System.Drawing.Point(649, 14);
             this.pictureBox6.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox6.Name = "pictureBox6";
-            this.pictureBox6.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox6.Size = new System.Drawing.Size(121, 88);
             this.pictureBox6.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox6.TabIndex = 5;
             this.pictureBox6.TabStop = false;
@@ -315,10 +315,10 @@
             // 
             this.pictureBox7.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox7.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox7.Location = new System.Drawing.Point(14, 129);
+            this.pictureBox7.Location = new System.Drawing.Point(14, 114);
             this.pictureBox7.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox7.Name = "pictureBox7";
-            this.pictureBox7.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox7.Size = new System.Drawing.Size(115, 88);
             this.pictureBox7.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox7.TabIndex = 6;
             this.pictureBox7.TabStop = false;
@@ -327,10 +327,10 @@
             // 
             this.pictureBox8.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox8.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox8.Location = new System.Drawing.Point(142, 129);
+            this.pictureBox8.Location = new System.Drawing.Point(141, 114);
             this.pictureBox8.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox8.Name = "pictureBox8";
-            this.pictureBox8.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox8.Size = new System.Drawing.Size(115, 88);
             this.pictureBox8.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox8.TabIndex = 7;
             this.pictureBox8.TabStop = false;
@@ -339,10 +339,10 @@
             // 
             this.pictureBox9.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox9.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox9.Location = new System.Drawing.Point(270, 129);
+            this.pictureBox9.Location = new System.Drawing.Point(268, 114);
             this.pictureBox9.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox9.Name = "pictureBox9";
-            this.pictureBox9.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox9.Size = new System.Drawing.Size(115, 88);
             this.pictureBox9.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox9.TabIndex = 8;
             this.pictureBox9.TabStop = false;
@@ -351,10 +351,10 @@
             // 
             this.pictureBox10.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox10.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox10.Location = new System.Drawing.Point(398, 129);
+            this.pictureBox10.Location = new System.Drawing.Point(395, 114);
             this.pictureBox10.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox10.Name = "pictureBox10";
-            this.pictureBox10.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox10.Size = new System.Drawing.Size(115, 88);
             this.pictureBox10.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox10.TabIndex = 9;
             this.pictureBox10.TabStop = false;
@@ -363,10 +363,10 @@
             // 
             this.pictureBox11.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox11.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox11.Location = new System.Drawing.Point(526, 129);
+            this.pictureBox11.Location = new System.Drawing.Point(522, 114);
             this.pictureBox11.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox11.Name = "pictureBox11";
-            this.pictureBox11.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox11.Size = new System.Drawing.Size(115, 88);
             this.pictureBox11.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox11.TabIndex = 10;
             this.pictureBox11.TabStop = false;
@@ -375,10 +375,10 @@
             // 
             this.pictureBox12.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox12.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox12.Location = new System.Drawing.Point(654, 129);
+            this.pictureBox12.Location = new System.Drawing.Point(649, 114);
             this.pictureBox12.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox12.Name = "pictureBox12";
-            this.pictureBox12.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox12.Size = new System.Drawing.Size(121, 88);
             this.pictureBox12.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox12.TabIndex = 11;
             this.pictureBox12.TabStop = false;
@@ -387,10 +387,10 @@
             // 
             this.pictureBox13.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox13.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox13.Location = new System.Drawing.Point(14, 244);
+            this.pictureBox13.Location = new System.Drawing.Point(14, 214);
             this.pictureBox13.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox13.Name = "pictureBox13";
-            this.pictureBox13.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox13.Size = new System.Drawing.Size(115, 88);
             this.pictureBox13.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox13.TabIndex = 12;
             this.pictureBox13.TabStop = false;
@@ -399,10 +399,10 @@
             // 
             this.pictureBox14.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox14.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox14.Location = new System.Drawing.Point(142, 244);
+            this.pictureBox14.Location = new System.Drawing.Point(141, 214);
             this.pictureBox14.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox14.Name = "pictureBox14";
-            this.pictureBox14.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox14.Size = new System.Drawing.Size(115, 88);
             this.pictureBox14.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox14.TabIndex = 13;
             this.pictureBox14.TabStop = false;
@@ -411,10 +411,10 @@
             // 
             this.pictureBox15.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox15.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox15.Location = new System.Drawing.Point(270, 244);
+            this.pictureBox15.Location = new System.Drawing.Point(268, 214);
             this.pictureBox15.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox15.Name = "pictureBox15";
-            this.pictureBox15.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox15.Size = new System.Drawing.Size(115, 88);
             this.pictureBox15.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox15.TabIndex = 14;
             this.pictureBox15.TabStop = false;
@@ -423,10 +423,10 @@
             // 
             this.pictureBox16.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox16.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox16.Location = new System.Drawing.Point(398, 244);
+            this.pictureBox16.Location = new System.Drawing.Point(395, 214);
             this.pictureBox16.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox16.Name = "pictureBox16";
-            this.pictureBox16.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox16.Size = new System.Drawing.Size(115, 88);
             this.pictureBox16.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox16.TabIndex = 15;
             this.pictureBox16.TabStop = false;
@@ -435,10 +435,10 @@
             // 
             this.pictureBox17.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox17.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox17.Location = new System.Drawing.Point(526, 244);
+            this.pictureBox17.Location = new System.Drawing.Point(522, 214);
             this.pictureBox17.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox17.Name = "pictureBox17";
-            this.pictureBox17.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox17.Size = new System.Drawing.Size(115, 88);
             this.pictureBox17.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox17.TabIndex = 16;
             this.pictureBox17.TabStop = false;
@@ -447,10 +447,10 @@
             // 
             this.pictureBox18.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox18.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox18.Location = new System.Drawing.Point(654, 244);
+            this.pictureBox18.Location = new System.Drawing.Point(649, 214);
             this.pictureBox18.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox18.Name = "pictureBox18";
-            this.pictureBox18.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox18.Size = new System.Drawing.Size(121, 88);
             this.pictureBox18.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox18.TabIndex = 17;
             this.pictureBox18.TabStop = false;
@@ -459,10 +459,10 @@
             // 
             this.pictureBox19.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox19.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox19.Location = new System.Drawing.Point(14, 359);
+            this.pictureBox19.Location = new System.Drawing.Point(14, 314);
             this.pictureBox19.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox19.Name = "pictureBox19";
-            this.pictureBox19.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox19.Size = new System.Drawing.Size(115, 88);
             this.pictureBox19.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox19.TabIndex = 18;
             this.pictureBox19.TabStop = false;
@@ -471,10 +471,10 @@
             // 
             this.pictureBox20.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox20.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox20.Location = new System.Drawing.Point(142, 359);
+            this.pictureBox20.Location = new System.Drawing.Point(141, 314);
             this.pictureBox20.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox20.Name = "pictureBox20";
-            this.pictureBox20.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox20.Size = new System.Drawing.Size(115, 88);
             this.pictureBox20.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox20.TabIndex = 19;
             this.pictureBox20.TabStop = false;
@@ -483,10 +483,10 @@
             // 
             this.pictureBox21.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox21.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox21.Location = new System.Drawing.Point(270, 359);
+            this.pictureBox21.Location = new System.Drawing.Point(268, 314);
             this.pictureBox21.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox21.Name = "pictureBox21";
-            this.pictureBox21.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox21.Size = new System.Drawing.Size(115, 88);
             this.pictureBox21.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox21.TabIndex = 20;
             this.pictureBox21.TabStop = false;
@@ -495,10 +495,10 @@
             // 
             this.pictureBox22.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox22.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox22.Location = new System.Drawing.Point(398, 359);
+            this.pictureBox22.Location = new System.Drawing.Point(395, 314);
             this.pictureBox22.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox22.Name = "pictureBox22";
-            this.pictureBox22.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox22.Size = new System.Drawing.Size(115, 88);
             this.pictureBox22.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox22.TabIndex = 21;
             this.pictureBox22.TabStop = false;
@@ -507,10 +507,10 @@
             // 
             this.pictureBox23.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox23.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox23.Location = new System.Drawing.Point(526, 359);
+            this.pictureBox23.Location = new System.Drawing.Point(522, 314);
             this.pictureBox23.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox23.Name = "pictureBox23";
-            this.pictureBox23.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox23.Size = new System.Drawing.Size(115, 88);
             this.pictureBox23.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox23.TabIndex = 22;
             this.pictureBox23.TabStop = false;
@@ -519,10 +519,10 @@
             // 
             this.pictureBox24.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox24.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox24.Location = new System.Drawing.Point(654, 359);
+            this.pictureBox24.Location = new System.Drawing.Point(649, 314);
             this.pictureBox24.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox24.Name = "pictureBox24";
-            this.pictureBox24.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox24.Size = new System.Drawing.Size(121, 88);
             this.pictureBox24.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox24.TabIndex = 23;
             this.pictureBox24.TabStop = false;
@@ -531,10 +531,10 @@
             // 
             this.pictureBox25.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox25.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox25.Location = new System.Drawing.Point(14, 474);
+            this.pictureBox25.Location = new System.Drawing.Point(14, 414);
             this.pictureBox25.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox25.Name = "pictureBox25";
-            this.pictureBox25.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox25.Size = new System.Drawing.Size(115, 88);
             this.pictureBox25.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox25.TabIndex = 24;
             this.pictureBox25.TabStop = false;
@@ -543,10 +543,10 @@
             // 
             this.pictureBox26.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox26.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox26.Location = new System.Drawing.Point(142, 474);
+            this.pictureBox26.Location = new System.Drawing.Point(141, 414);
             this.pictureBox26.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox26.Name = "pictureBox26";
-            this.pictureBox26.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox26.Size = new System.Drawing.Size(115, 88);
             this.pictureBox26.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox26.TabIndex = 25;
             this.pictureBox26.TabStop = false;
@@ -555,10 +555,10 @@
             // 
             this.pictureBox27.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox27.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox27.Location = new System.Drawing.Point(270, 474);
+            this.pictureBox27.Location = new System.Drawing.Point(268, 414);
             this.pictureBox27.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox27.Name = "pictureBox27";
-            this.pictureBox27.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox27.Size = new System.Drawing.Size(115, 88);
             this.pictureBox27.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox27.TabIndex = 26;
             this.pictureBox27.TabStop = false;
@@ -567,10 +567,10 @@
             // 
             this.pictureBox28.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox28.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox28.Location = new System.Drawing.Point(398, 474);
+            this.pictureBox28.Location = new System.Drawing.Point(395, 414);
             this.pictureBox28.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox28.Name = "pictureBox28";
-            this.pictureBox28.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox28.Size = new System.Drawing.Size(115, 88);
             this.pictureBox28.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox28.TabIndex = 27;
             this.pictureBox28.TabStop = false;
@@ -579,10 +579,10 @@
             // 
             this.pictureBox29.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox29.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox29.Location = new System.Drawing.Point(526, 474);
+            this.pictureBox29.Location = new System.Drawing.Point(522, 414);
             this.pictureBox29.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox29.Name = "pictureBox29";
-            this.pictureBox29.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox29.Size = new System.Drawing.Size(115, 88);
             this.pictureBox29.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox29.TabIndex = 28;
             this.pictureBox29.TabStop = false;
@@ -591,10 +591,10 @@
             // 
             this.pictureBox30.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox30.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox30.Location = new System.Drawing.Point(654, 474);
+            this.pictureBox30.Location = new System.Drawing.Point(649, 414);
             this.pictureBox30.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox30.Name = "pictureBox30";
-            this.pictureBox30.Size = new System.Drawing.Size(116, 103);
+            this.pictureBox30.Size = new System.Drawing.Size(121, 88);
             this.pictureBox30.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox30.TabIndex = 29;
             this.pictureBox30.TabStop = false;
@@ -603,10 +603,10 @@
             // 
             this.pictureBox31.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox31.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox31.Location = new System.Drawing.Point(14, 589);
+            this.pictureBox31.Location = new System.Drawing.Point(14, 514);
             this.pictureBox31.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox31.Name = "pictureBox31";
-            this.pictureBox31.Size = new System.Drawing.Size(116, 106);
+            this.pictureBox31.Size = new System.Drawing.Size(115, 93);
             this.pictureBox31.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox31.TabIndex = 30;
             this.pictureBox31.TabStop = false;
@@ -615,10 +615,10 @@
             // 
             this.pictureBox32.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox32.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox32.Location = new System.Drawing.Point(142, 589);
+            this.pictureBox32.Location = new System.Drawing.Point(141, 514);
             this.pictureBox32.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox32.Name = "pictureBox32";
-            this.pictureBox32.Size = new System.Drawing.Size(116, 106);
+            this.pictureBox32.Size = new System.Drawing.Size(115, 93);
             this.pictureBox32.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox32.TabIndex = 31;
             this.pictureBox32.TabStop = false;
@@ -627,10 +627,10 @@
             // 
             this.pictureBox33.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox33.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox33.Location = new System.Drawing.Point(270, 589);
+            this.pictureBox33.Location = new System.Drawing.Point(268, 514);
             this.pictureBox33.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox33.Name = "pictureBox33";
-            this.pictureBox33.Size = new System.Drawing.Size(116, 106);
+            this.pictureBox33.Size = new System.Drawing.Size(115, 93);
             this.pictureBox33.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox33.TabIndex = 32;
             this.pictureBox33.TabStop = false;
@@ -639,10 +639,10 @@
             // 
             this.pictureBox34.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox34.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox34.Location = new System.Drawing.Point(398, 589);
+            this.pictureBox34.Location = new System.Drawing.Point(395, 514);
             this.pictureBox34.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox34.Name = "pictureBox34";
-            this.pictureBox34.Size = new System.Drawing.Size(116, 106);
+            this.pictureBox34.Size = new System.Drawing.Size(115, 93);
             this.pictureBox34.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox34.TabIndex = 33;
             this.pictureBox34.TabStop = false;
@@ -651,10 +651,10 @@
             // 
             this.pictureBox35.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox35.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox35.Location = new System.Drawing.Point(526, 589);
+            this.pictureBox35.Location = new System.Drawing.Point(522, 514);
             this.pictureBox35.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox35.Name = "pictureBox35";
-            this.pictureBox35.Size = new System.Drawing.Size(116, 106);
+            this.pictureBox35.Size = new System.Drawing.Size(115, 93);
             this.pictureBox35.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox35.TabIndex = 34;
             this.pictureBox35.TabStop = false;
@@ -663,20 +663,20 @@
             // 
             this.pictureBox36.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox36.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox36.Location = new System.Drawing.Point(654, 589);
+            this.pictureBox36.Location = new System.Drawing.Point(649, 514);
             this.pictureBox36.Margin = new System.Windows.Forms.Padding(6);
             this.pictureBox36.Name = "pictureBox36";
-            this.pictureBox36.Size = new System.Drawing.Size(116, 106);
+            this.pictureBox36.Size = new System.Drawing.Size(121, 93);
             this.pictureBox36.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox36.TabIndex = 35;
             this.pictureBox36.TabStop = false;
             // 
             // Form1
             // 
-            this.ClientSize = new System.Drawing.Size(784, 749);
+            this.ClientSize = new System.Drawing.Size(784, 661);
             this.Controls.Add(this.tableLayoutPanel1);
             this.Controls.Add(this.panelTop);
-            this.MinimumSize = new System.Drawing.Size(600, 600);
+            this.MinimumSize = new System.Drawing.Size(800, 700);
             this.Name = "Form1";
             this.Text = "Memorama 6x6";
             this.Load += new System.EventHandler(this.Form1_Load);
